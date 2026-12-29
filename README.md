@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-priyanshu--shukla--mca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-shukla-mca/)
 [![GitHub](https://img.shields.io/badge/GitHub-Novaaaa07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Novaaaa07)
+[![Instagram](https://img.shields.io/badge/Instagram-%40priyanshu____shukla.07-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/priyanshu__shukla.07/)
 [![Email](https://img.shields.io/badge/Email-shuklapriyanshu188%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shuklapriyanshu188@gmail.com)
 
 </div>
